@@ -1,7 +1,8 @@
 import mongoose from 'mongoose';
-
-//const mongoURL = 'mongodb://localhost:27017/hotels';
-const mongoURL = 'mongodb+srv://sridhar:sridhar9710@cluster0.fzej245.mongodb.net/';
+import dotenv from 'dotenv';
+dotenv.config();
+//const mongoURL = process.env.MONGODB_URL_LOCAL;
+const mongoURL = process.env.MONGODB_URL;
 
 mongoose.connect(mongoURL,{
      useNewUrlParser:true,
